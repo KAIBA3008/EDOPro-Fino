@@ -7,15 +7,15 @@ Versión modificada de EDOPro (simulador de duelos de Yu-Gi-Oh!) con look tipo M
 ## Descargar el juego (primera vez)
 
 1. Entra a **[Descargas (Releases)](../../releases/latest)**.
-2. Baja **todos** los archivos que dicen `Instalar EDOPro Fino` (el `.exe` y los `.bin`). Van en pedazos porque el juego trae más de 2 GB de imágenes.
-3. Déjalos **juntos en la misma carpeta** y abre `Instalar EDOPro Fino.exe`.
+2. Baja **los 3 archivos** que empiezan con `Instalar-EDOPro-Fino` (el `.exe` y los dos `.bin`). Van en pedazos porque el juego trae más de 2 GB de imágenes.
+3. Déjalos **juntos en la misma carpeta** y abre `Instalar-EDOPro-Fino.exe`.
 4. Sigue los pasos. Al final se abre el juego.
 
 > Si Windows dice "Windows protegió su PC", dale a **Más información → Ejecutar de todas formas**. Pasa porque el instalador no está firmado.
 
 ## Actualizar
 
-Cuando salga una versión nueva, en **[Descargas](../../releases/latest)** va a estar el archivo `Actualizar EDOPro Fino.zip`. Cierra el juego, descomprime el zip **encima** de la carpeta donde lo instalaste (acepta reemplazar) y listo. Tus mazos y repeticiones no se tocan.
+Cuando salga una versión nueva, en **[Descargas](../../releases/latest)** va a estar el archivo `Actualizar-EDOPro-Fino.zip`. Cierra el juego, descomprime el zip **encima** de la carpeta donde lo instalaste (acepta reemplazar) y listo. Tus mazos y repeticiones no se tocan.
 
 ## Jugar con amigos
 
